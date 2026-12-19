@@ -14,12 +14,12 @@ Docs: [docs.fevio.co.uk](https://docs.fevio.co.uk) · [docs.fevio.ro](https://do
 
 | Repo | What it is |
 |---|---|
-| [openapi](https://github.com/fevio/openapi) | OpenAPI specs of the public API, one per site |
-| [fevio-python](https://github.com/fevio/fevio-python) | Python client |
-| [fevio-node](https://github.com/fevio/fevio-node) | TypeScript / JavaScript client |
-| [fevio-cli](https://github.com/fevio/fevio-cli) | `fevio company 00445790` from the terminal |
-| [fevio-mcp](https://github.com/fevio/fevio-mcp) | How to connect Claude, ChatGPT and Cursor to the Fevio MCP servers |
-| [n8n-nodes-fevio](https://github.com/fevio/n8n-nodes-fevio) | n8n community node |
-| [industry-codes](https://github.com/fevio/industry-codes) | UK SIC 2007 and NACE Rev. 2 / 2.1 codes as CSV and JSON |
+| [openapi](https://github.com/getfevio/openapi) | OpenAPI specs of the public API, one per site |
+| [fevio-python](https://github.com/getfevio/fevio-python) | Python client |
+| [fevio-node](https://github.com/getfevio/fevio-node) | TypeScript / JavaScript client |
+| [fevio-cli](https://github.com/getfevio/fevio-cli) | `fevio company 00445790` from the terminal |
+| [fevio-mcp](https://github.com/getfevio/fevio-mcp) | How to connect Claude, ChatGPT and Cursor to the Fevio MCP servers |
+| [n8n-nodes-fevio](https://github.com/getfevio/n8n-nodes-fevio) | n8n community node |
+| [industry-codes](https://github.com/getfevio/industry-codes) | UK SIC 2007 and NACE Rev. 2 / 2.1 codes as CSV and JSON |
 
 Questions: contact@fevio.co.uk
